@@ -1,0 +1,32 @@
+{
+  "name": "fe-gacoan",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@headlessui/react": "^2.2.9",
+    "@heroicons/react": "^2.2.0",
+    "axios": "^1.13.0",
+    "fs": "^0.0.1-security",
+    "joi": "^18.0.1",
+    "link": "^2.1.1",
+    "multer": "^2.0.2",
+    "next": "16.0.0",
+    "path": "^0.12.7",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "router": "^2.2.0",
+    "sweetalert2": "^11.26.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "eslint": "^9",
+    "eslint-config-next": "16.0.0",
+    "tailwindcss": "^4"
+  }
+}
